@@ -7,7 +7,7 @@
     "postinstall": "lefthook install"
   },
   "devDependencies": {
-    "lefthook": "^2.1.9",
+    "lefthook": "^2.3.2",
     "prettier": "^3.8.4"
   }
 }
